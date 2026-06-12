@@ -1,0 +1,5 @@
+[db]
+host=YOUR_RDS_ENDPOINT
+port=5432
+user=YOUR_DB_USER
+password=YOUR_DB_PASSWORD

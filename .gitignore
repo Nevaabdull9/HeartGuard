@@ -1,0 +1,40 @@
+# Terraform state and local data
+**/.terraform/
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+*.tfplan
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Python virtual environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pyw
+
+# Trained model artifacts
+*.pkl
+*.joblib
+*.h5
+*.model
+
+# Jupyter
+*.ipynb
+.ipynb_checkpoints/
+
+# App config with credentials
+config.ini
+
+# VS Code
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
